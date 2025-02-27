@@ -44,7 +44,7 @@ export interface ISendEmailUseCase {
 ```
 
 ***
-### Adepters
+### ✅ Adepters
 
 > api 요청 시 routing 을 받을 controller
 
