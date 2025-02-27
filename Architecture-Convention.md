@@ -24,7 +24,7 @@ export class SignUpUseCase {...
 ```
 2. **DTO**
     - 폴더 명: dtos
-    - 파일 명 : [name]DTO `예) UserUpdateDTO.ts` => 파스칼 케이스
+    - 파일 명 : [name]DTO `예) UpdateUserDTO.ts` => 파스칼 케이스
     - 내부 키값 선언: ⚠️ 카멜케이스  
 ```
 export interface UserUpdateDto {
