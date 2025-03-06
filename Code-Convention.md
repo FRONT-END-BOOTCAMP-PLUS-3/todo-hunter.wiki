@@ -1,5 +1,9 @@
 ### 폴더 및 변수명
 - 폴더명 : kebab-case
+- 파일명
+  - 컴포넌트 : PascalCase
+  - 컴포넌트가 아닌 경우 : 소문자 > 단어 늘어날 경우 `kebab-case` 
+(예: Zustand 스토어 파일명 user-store.tsx)
 - 변수명 : camelCase
 - 상수명 : UPPER_CASE
 - 컴포넌트, 함수명 : PascalCase
