@@ -3,7 +3,6 @@
 - 파일명
   - 컴포넌트 : PascalCase
   - 컴포넌트가 아닌 경우 : camelCase 예) util 폴더 내부 store authStore.ts
-(예: Zustand 스토어 파일명 user-store.tsx)
 - 변수명 : camelCase
 - 상수명 : UPPER_CASE
 - 컴포넌트, 함수명 : PascalCase
